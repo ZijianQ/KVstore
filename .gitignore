@@ -1,0 +1,5 @@
+# Compiled Java classes
+*.class
+
+# macOS
+.DS_Store

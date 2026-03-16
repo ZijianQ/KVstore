@@ -1,0 +1,19 @@
+## Technical Impressions
+
+One of the most challenging aspects of this assignment was understanding 
+how a distributed system behaves when deployed on multiple machines,
+especially in a real-world cluster environment like UWT. 
+While the implementation of the Paxos algorithm itself is conceptually 
+clear (thanks to its well-defined proposer, acceptor, and learner roles),
+ we still need to think about how these components communicate in a physically distributed environment.
+Each replica can run on a different server and have its own IP address and RMI registry. 
+I was only thinking beyond the local machine configuration, as most of the projects we
+have done in the past in the coursework were local. The importance of network binding,
+address registration, and external connectivity in distributed systems is self-evident, 
+and they are the embodiment of the practicality of distributed systems. 
+I have to say that each assignment had an aspect that was difficult for me,
+but it pushed me to think from different angles to understand,
+so that I could ask more questions and learn more in the process of seeking answers. 
+After doing further research, I found that this area is closely related to my previous areas of interest,
+which prompted me to further explore cluster-based deployment tools, cloud service orchestration (such as Kubernetes), 
+and actual service discovery frameworks.
